@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>计科2301王少伟网页作品集</title>
+  <style>
+    /* 全局样式重置 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "微软雅黑", sans-serif;
+    }
+    body {
+      /* 新增背景图样式 */
+      background-image: url('geren.jpg'); /* 背景图路径 */
+      background-size: cover; /* 图片覆盖整个屏幕 */
+      background-position: center; /* 图片居中显示 */
+      background-repeat: no-repeat; /* 图片不重复 */
+      background-attachment: fixed; /* 滚动时背景固定 */
+      
+      padding: 20px;
+      min-height: 100vh; /* 确保背景覆盖整个页面高度 */
+    }
+    /* 标题样式（新增半透明背景增强可读性） */
+    .title {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 24px;
+      font-weight: bold;
+      color: #fff; /* 白色文字适配背景 */
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5); /* 文字阴影增强清晰度 */
+      padding: 15px;
+      background-color: rgba(0,0,0,0.3); /* 半透明黑背景 */
+      border-radius: 8px;
+      display: inline-block; /* 自适应文字宽度 */
+      margin-left: auto;
+      margin-right: auto;
+      position: relative;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    /* 卡片容器：弹性布局实现响应式换行 */
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px 0;
+    }
+    /* 单个卡片样式 */
+    .card {
+      width: 300px;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); /* 加深阴影适配背景 */
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      text-decoration: none; /* 去除链接下划线 */
+      color: #333; /* 卡片文字颜色 */
+    }
+    /* 鼠标悬浮效果：垂直上浮+阴影加深 */
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    }
+    /* 卡片内图片样式 */
+    .card img {
+      width: 100%;
+      height: 200px; /* 固定图片高度，保持卡片一致性 */
+      object-fit: cover; /* 图片自适应裁剪，避免变形 */
+    }
+    /* 应用名称样式：水平居中 */
+    .card .app-name {
+      text-align: center;
+      padding: 10px;
+      font-size: 16px;
+      font-weight: 500;
+    }
+    /* 响应式适配：小屏幕下卡片宽度自适应 */
+    @media (max-width: 768px) {
+      .card {
+        width: 100%;
+        max-width: 300px;
+      }
+      .title {
+        font-size: 20px;
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 标题：班级+姓名+作品集 -->
+  <h1 class="title">计科2301王少伟网页作品集</h1>
+
+  <!-- 卡片容器：包含五个应用卡片 -->
+  <div class="card-container">
+    <!-- todo-app 卡片 -->
+    <a href="https://todo-list-49fb.vercel.app/" class="card" target="_blank">
+      <img src="todo-app.png" alt="todo-app">
+      <div class="app-name">todo-app</div>
+    </a>
+
+    <!-- form-validator 卡片 -->
+    <a href="https://web-beta-eight-73.vercel.app/" class="card" target="_blank">
+      <img src="form-validator.png" alt="form-validator">
+      <div class="app-name">form-validator</div>
+    </a>
+
+    <!-- recipe-finder 卡片 -->
+    <a href="https://recrpi.vercel.app/" class="card" target="_blank">
+      <img src="recipe-finder.png" alt="recipe-finder">
+      <div class="app-name">recipe-finder</div>
+    </a>
+
+    <!-- quiz-game 卡片 -->
+    <a href="https://quizgame-topaz.vercel.app/" class="card" target="_blank">
+      <img src="quiz-game.png" alt="quiz-game">
+      <div class="app-name">quiz-game</div>
+    </a>
+
+    <!-- password-generator 卡片 -->
+    <a href="https://mima-gray.vercel.app/" class="card" target="_blank">
+      <img src="password-generator.png" alt="password-generator">
+      <div class="app-name">password-generator</div>
+    </a>
+  </div>
+</body>
+</html>
